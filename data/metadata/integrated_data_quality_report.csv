@@ -1,0 +1,9 @@
+controle,resultat,statut
+Nombre de lignes,1404,VALIDÉ
+Nombre de pays,54,VALIDÉ
+Doublons pays-année,0,VALIDÉ
+Valeurs démographiques manquantes,0,VALIDÉ
+Cohérence total WUP,Écart maximal : 1.00 personnes,VALIDÉ
+Cohérence Cities + Towns WUP,Écart maximal : 1.00 personnes,VALIDÉ
+Cohérence total WDI,Écart maximal : 0.00 personnes,VALIDÉ
+Écart absolu entre les totaux WUP et WDI,"Maximum : 1,129,982.00 personnes",INFORMATIF

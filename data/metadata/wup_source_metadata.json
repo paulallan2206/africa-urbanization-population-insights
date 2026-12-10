@@ -1,0 +1,26 @@
+{
+    "source": "United Nations - World Urbanization Prospects 2025",
+    "organization": "UN DESA - Population Division",
+    "dataset": "WUP2025-F01",
+    "reference": "POP/DB/WUP/Rev.2025/F01",
+    "filename": "WUP2025-F01-Degree-of-Urbanization_Pop_by_category.xlsx",
+    "source_url": "https://population.un.org/wup/assets/Download/Countries%20and%20Aggregates/WUP2025-F01-Degree-of-Urbanization_Pop_by_category.xlsx",
+    "license": "CC BY 3.0 IGO",
+    "retrieved_at_utc": "2026-12-09T15:36:16.224709+00:00",
+    "unit": "Thousands of inhabitants",
+    "geographic_scope": "54 African countries",
+    "period": "2000-2025",
+    "categories": [
+        "Rural",
+        "Towns",
+        "Cities",
+        "Cities and Towns",
+        "Total"
+    ],
+    "observations": 7020,
+    "extraction_method": "Selection by ISO3 country codes and extraction of annual values from the five WUP sheets.",
+    "notes": [
+        "Cities and Towns is an aggregate; do not add it again to Cities and Towns components.",
+        "Missing ISO2 codes and geographic annotations are preserved from the original source."
+    ]
+}

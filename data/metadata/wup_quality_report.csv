@@ -1,0 +1,10 @@
+controle,resultat,statut
+Nombre de pays africains,54,VALIDÉ
+Nombre d'années,26,VALIDÉ
+Période étudiée,2000–2025,VALIDÉ
+Nombre de catégories,5,VALIDÉ
+Nombre total d'observations,7020,VALIDÉ
+"Doublons sur pays, année et catégorie",0,VALIDÉ
+Valeurs de population manquantes,0,VALIDÉ
+Codes ISO2 manquants,130,DOCUMENTÉ
+Pays avec annotations géographiques,2,DOCUMENTÉ

@@ -1,0 +1,55 @@
+﻿country,iso3,region,income_level
+Algeria,DZA,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+Angola,AGO,Sub-Saharan Africa ,Lower middle income
+Benin,BEN,Sub-Saharan Africa ,Lower middle income
+Botswana,BWA,Sub-Saharan Africa ,Upper middle income
+Burkina Faso,BFA,Sub-Saharan Africa ,Low income
+Burundi,BDI,Sub-Saharan Africa ,Low income
+Cabo Verde,CPV,Sub-Saharan Africa ,Upper middle income
+Cameroon,CMR,Sub-Saharan Africa ,Lower middle income
+Central African Republic,CAF,Sub-Saharan Africa ,Low income
+Chad,TCD,Sub-Saharan Africa ,Low income
+Comoros,COM,Sub-Saharan Africa ,Lower middle income
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa ,Low income
+"Congo, Rep.",COG,Sub-Saharan Africa ,Lower middle income
+Cote d'Ivoire,CIV,Sub-Saharan Africa ,Lower middle income
+Djibouti,DJI,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+Equatorial Guinea,GNQ,Sub-Saharan Africa ,Upper middle income
+Eritrea,ERI,Sub-Saharan Africa ,Low income
+Eswatini,SWZ,Sub-Saharan Africa ,Lower middle income
+Ethiopia,ETH,Sub-Saharan Africa ,Low income
+Gabon,GAB,Sub-Saharan Africa ,Upper middle income
+"Gambia, The",GMB,Sub-Saharan Africa ,Low income
+Ghana,GHA,Sub-Saharan Africa ,Lower middle income
+Guinea,GIN,Sub-Saharan Africa ,Lower middle income
+Guinea-Bissau,GNB,Sub-Saharan Africa ,Low income
+Kenya,KEN,Sub-Saharan Africa ,Lower middle income
+Lesotho,LSO,Sub-Saharan Africa ,Lower middle income
+Liberia,LBR,Sub-Saharan Africa ,Low income
+Libya,LBY,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income
+Madagascar,MDG,Sub-Saharan Africa ,Low income
+Malawi,MWI,Sub-Saharan Africa ,Low income
+Mali,MLI,Sub-Saharan Africa ,Low income
+Mauritania,MRT,Sub-Saharan Africa ,Lower middle income
+Mauritius,MUS,Sub-Saharan Africa ,Upper middle income
+Morocco,MAR,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+Mozambique,MOZ,Sub-Saharan Africa ,Low income
+Namibia,NAM,Sub-Saharan Africa ,Lower middle income
+Niger,NER,Sub-Saharan Africa ,Low income
+Nigeria,NGA,Sub-Saharan Africa ,Lower middle income
+Rwanda,RWA,Sub-Saharan Africa ,Low income
+Sao Tome and Principe,STP,Sub-Saharan Africa ,Lower middle income
+Senegal,SEN,Sub-Saharan Africa ,Lower middle income
+Seychelles,SYC,Sub-Saharan Africa ,High income
+Sierra Leone,SLE,Sub-Saharan Africa ,Low income
+"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa ,Low income
+South Africa,ZAF,Sub-Saharan Africa ,Upper middle income
+South Sudan,SSD,Sub-Saharan Africa ,Low income
+Sudan,SDN,Sub-Saharan Africa ,Low income
+Tanzania,TZA,Sub-Saharan Africa ,Lower middle income
+Togo,TGO,Sub-Saharan Africa ,Lower middle income
+Tunisia,TUN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+Uganda,UGA,Sub-Saharan Africa ,Low income
+Zambia,ZMB,Sub-Saharan Africa ,Lower middle income
+Zimbabwe,ZWE,Sub-Saharan Africa ,Lower middle income

@@ -1,0 +1,5 @@
+﻿indicator_code,observations_received,countries_with_data,expected_countries,countries_missing,years_covered,missing_values,coverage_percent,status
+SP.POP.TOTL,1404,54,54,0,26,0,100.0,RETRIEVED
+SP.URB.TOTL,1404,54,54,0,26,0,100.0,RETRIEVED
+SP.URB.TOTL.IN.ZS,1404,54,54,0,26,0,100.0,RETRIEVED
+SP.RUR.TOTL,1404,54,54,0,26,0,100.0,RETRIEVED
