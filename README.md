@@ -153,7 +153,7 @@ This license does not replace or modify the licenses and terms applicable to thi
 
 ## Author
 
-**Paul Allan Junior Meye Sika**  
+**Paul Allan Junior MEYE SIKA**  
 AI & Data Engineer | Founder of Auralis Technology
 
 GitHub: [@paulallan2206](https://github.com/paulallan2206)
